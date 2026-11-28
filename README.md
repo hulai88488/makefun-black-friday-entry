@@ -1,8 +1,8 @@
 # Black Friday Deal Finder 2026
 
-[![make.fun](https://make.fun/badge/owner/hulai88488)](https://make.fun)
-[![make.fun](https://make.fun/badge/competition/black-friday-deal-finder-01)](https://make.fun/bounty/black-friday-deal-finder-01)
-[![make.fun](https://make.fun/badge/entry/black-friday-deal-finder-01)](https://make.fun/bounty/black-friday-deal-finder-01)
+[![make.fun · black-friday-deal-finder-01](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![rank](https://make.fun/badge/black-friday-deal-finder-01/hulai88488/makefun-black-friday-entry/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![reward](https://make.fun/badge/black-friday-deal-finder-01/hulai88488/makefun-black-friday-entry/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
 
 A real Black Friday deal finder: 24 Black Friday and Cyber Monday deals the agent found and checked on November 28, 2026, each with its store link, sale price, usual price, check time and source roundup — searchable and filterable by category, store and discount, with a signal that says whether the deal is really a deal.
 

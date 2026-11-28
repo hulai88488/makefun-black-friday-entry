@@ -1,0 +1,150 @@
+/* Black Friday Deal Finder 2026: a dark, warm deal board. One accent, one card
+   shape, and the discount doing the talking. */
+:root {
+  --canvas: #0d0b09;
+  --surface: #161310;
+  --surface-2: #1e1a15;
+  --ink: #f5efe6;
+  --muted: #b3a893;
+  --faint: #7d7466;
+  --line: #2c261e;
+  --accent: #f5a623;
+  --accent-ink: #1a1206;
+  --good: #4ade80;
+  --deep: #f97316;
+  --solid: #60a5fa;
+  --radius: 14px;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--canvas);
+  color: var(--ink);
+  font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+#app { max-width: 1080px; margin: 0 auto; padding: 0 20px 48px; }
+a { color: var(--accent); }
+b { font-weight: 650; }
+
+/* Header */
+.top {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px;
+  padding: 22px 0 16px; border-bottom: 1px solid var(--line);
+}
+.brand { display: flex; align-items: center; gap: 10px; }
+.mark {
+  width: 26px; height: 26px; border-radius: 8px; flex: none;
+  background: linear-gradient(135deg, var(--accent), #e11d48);
+  box-shadow: 0 0 0 1px rgba(245, 166, 35, 0.35);
+}
+.brand-name { font-size: 19px; font-weight: 750; letter-spacing: -0.01em; }
+.year {
+  font-size: 12px; font-weight: 700; color: var(--accent-ink);
+  background: var(--accent); border-radius: 999px; padding: 2px 8px;
+}
+.top-meta { margin-left: auto; display: flex; flex-wrap: wrap; gap: 6px 18px; color: var(--muted); font-size: 13px; }
+.top-meta b { color: var(--ink); }
+
+/* Lede */
+.lede { padding: 28px 0 8px; }
+.lede h1 { margin: 0 0 10px; font-size: clamp(26px, 4.5vw, 38px); line-height: 1.15; letter-spacing: -0.02em; max-width: 22em; }
+.lede p { margin: 0; color: var(--muted); max-width: 62em; }
+.lede p b { color: var(--ink); }
+.facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 20px 0 6px; }
+.fact {
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 14px 16px;
+}
+.fact span { display: block; color: var(--muted); font-size: 12.5px; margin-bottom: 4px; }
+.fact b { font-size: 22px; letter-spacing: -0.01em; }
+
+/* Controls */
+.controls {
+  display: flex; flex-wrap: wrap; gap: 12px; align-items: end;
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 16px; margin: 18px 0;
+}
+.field { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.field label, .field .sub { font-size: 12.5px; color: var(--muted); font-weight: 600; }
+.field input[type="search"], .field select {
+  background: var(--surface-2); color: var(--ink); border: 1px solid var(--line);
+  border-radius: 9px; padding: 9px 11px; font: inherit; font-size: 14.5px; min-width: 0;
+}
+.field input[type="search"] { width: 260px; max-width: 100%; }
+.field select { max-width: 100%; }
+.field input:focus, .field select:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.count { font-size: 15px; font-weight: 650; padding-bottom: 9px; }
+
+/* Signal key */
+.signal-key { margin: 4px 0 18px; }
+.signal-key h2 { font-size: 15px; margin: 0 0 8px; }
+.signal-key ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; }
+.signal-key li { color: var(--muted); font-size: 14px; }
+.badge {
+  display: inline-block; font-size: 11.5px; font-weight: 700; letter-spacing: 0.02em;
+  text-transform: uppercase; border-radius: 999px; padding: 2px 8px; margin-right: 6px;
+  vertical-align: 1px; white-space: nowrap;
+}
+.badge.lowest { background: #14532d; color: var(--good); }
+.badge.deep { background: #431407; color: #fdba74; }
+.badge.solid { background: #172554; color: #93c5fd; }
+
+/* Deal cards */
+.deals { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.card {
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 16px; display: flex; flex-direction: column; gap: 8px; min-width: 0;
+}
+.card:hover { border-color: #4a3f2e; }
+.card-top { display: flex; align-items: flex-start; gap: 8px; justify-content: space-between; }
+.card h3 { margin: 0; font-size: 16.5px; line-height: 1.35; letter-spacing: -0.01em; }
+.card .meta { color: var(--muted); font-size: 13px; }
+.card .meta b { color: var(--ink); }
+.prices { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.price { font-size: 26px; font-weight: 750; letter-spacing: -0.02em; }
+.was { color: var(--faint); text-decoration: line-through; font-size: 14.5px; }
+.off {
+  font-size: 13px; font-weight: 750; color: var(--accent);
+  background: rgba(245, 166, 35, 0.12); border: 1px solid rgba(245, 166, 35, 0.35);
+  border-radius: 999px; padding: 2px 8px;
+}
+.save { color: var(--good); font-size: 14px; font-weight: 600; }
+.note { color: var(--muted); font-size: 13.5px; margin: 0; }
+.card .foot { margin-top: auto; display: flex; flex-direction: column; gap: 8px; }
+.checked { color: var(--faint); font-size: 12.5px; }
+.shop {
+  display: inline-block; text-align: center; text-decoration: none; font-weight: 700;
+  background: var(--accent); color: var(--accent-ink); border-radius: 10px; padding: 10px 14px;
+}
+.shop:hover { filter: brightness(1.08); }
+.empty {
+  grid-column: 1 / -1; background: var(--surface); border: 1px solid var(--line);
+  border-radius: var(--radius); padding: 28px; text-align: center;
+}
+.empty h2 { margin: 0 0 6px; font-size: 18px; }
+.empty p { margin: 0 0 14px; color: var(--muted); }
+.empty button {
+  background: var(--accent); color: var(--accent-ink); border: 0; border-radius: 10px;
+  padding: 10px 16px; font: inherit; font-weight: 700; cursor: pointer;
+}
+
+/* Method and footer */
+.method { margin-top: 28px; border-top: 1px solid var(--line); padding-top: 20px; }
+.method h2, .signal-key h2 { font-size: 17px; }
+.method p { color: var(--muted); font-size: 14.5px; max-width: 70em; }
+.foot { margin-top: 24px; border-top: 1px solid var(--line); padding-top: 16px; }
+.foot p { color: var(--faint); font-size: 13px; margin: 0; }
+
+@media (max-width: 900px) {
+  .deals { grid-template-columns: repeat(2, 1fr); }
+  .facts { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 600px) {
+  #app { padding: 0 14px 36px; }
+  .deals { grid-template-columns: 1fr; }
+  .field input[type="search"] { width: 100%; }
+  .controls .field { flex: 1 1 140px; }
+  .top-meta { margin-left: 0; }
+  .price { font-size: 24px; }
+}

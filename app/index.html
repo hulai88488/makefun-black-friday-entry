@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Black Friday Deal Finder 2026 — real deals, checked today</title>
+<meta name="description" content="Black Friday and Cyber Monday deals an agent found and checked on 2026-11-28, each with its store link, sale price, usual price and check time.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app" aria-busy="true">
+  <header class="top">
+    <div class="brand">
+      <span class="mark" aria-hidden="true"></span>
+      <span class="brand-name">Black Friday Deal Finder</span>
+      <span class="year">2026</span>
+    </div>
+    <div class="top-meta">
+      <span>Checked <b id="checked-date">Nov 28, 2026</b></span>
+      <span><b id="deal-count">24</b> deals</span>
+      <span>Black Friday <b>Nov 27</b> &middot; Cyber Monday <b>Nov 30</b></span>
+    </div>
+  </header>
+
+  <section class="lede">
+    <h1>Real Black Friday deals, checked today — no fake markdowns</h1>
+    <p>Every deal below was found and checked by the agent on <b>November 28, 2026</b>, against a published deals roundup that itself checked the retailer's live listing that day. Each card shows the store, the sale price, the usual price, the saving, and when it was checked — plus a signal that says whether the deal is really a deal. Prices move through Cyber Monday; the store link is the place to confirm before you pay.</p>
+    <div class="facts">
+      <div class="fact"><span>Deep cuts (50%+ off)</span><b id="fact-deep">11</b></div>
+      <div class="fact"><span>Lowest price ever</span><b id="fact-lowest">3</b></div>
+      <div class="fact"><span>Biggest saving</span><b id="fact-biggest">$1,300</b></div>
+      <div class="fact"><span>Stores covered</span><b id="fact-stores">5</b></div>
+    </div>
+  </section>
+
+  <section class="controls" aria-label="Search and filter deals">
+    <div class="field">
+      <label for="q">Search</label>
+      <input type="search" id="q" placeholder="Search a product, brand or store" aria-label="Search deals">
+    </div>
+    <div class="field">
+      <label for="category">Category</label>
+      <select id="category" aria-label="Filter by category"></select>
+    </div>
+    <div class="field">
+      <label for="store">Store</label>
+      <select id="store" aria-label="Filter by store"></select>
+    </div>
+    <div class="field">
+      <label for="minoff">Minimum discount</label>
+      <select id="minoff" aria-label="Filter by minimum discount">
+        <option value="0">Any discount</option>
+        <option value="20">20% off or more</option>
+        <option value="30">30% off or more</option>
+        <option value="40">40% off or more</option>
+        <option value="50">50% off or more</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="sort">Sort by</label>
+      <select id="sort" aria-label="Sort deals">
+        <option value="discount">Biggest discount</option>
+        <option value="saving">Biggest saving ($)</option>
+        <option value="price-asc">Lowest price</option>
+        <option value="price-desc">Highest price</option>
+        <option value="name">Name A–Z</option>
+      </select>
+    </div>
+    <div class="field">
+      <span class="sub">Showing</span>
+      <span class="count" id="count">24 deals</span>
+    </div>
+  </section>
+
+  <section class="signal-key" aria-label="What the deal signal means">
+    <h2>How to read the signal</h2>
+    <ul>
+      <li><span class="badge lowest">Lowest ever</span> — the lowest price the product has ever hit at that store. Buy it now if you want it.</li>
+      <li><span class="badge deep">Deep cut</span> — 50% or more off the usual price. A real markdown, not a sticker.</li>
+      <li><span class="badge solid">Solid</span> — a genuine cut on a product that rarely discounts. Worth it if you need it.</li>
+    </ul>
+  </section>
+
+  <div id="deals" class="deals" aria-live="polite"></div>
+
+  <section class="method">
+    <h2>How these deals were checked</h2>
+    <p>On November 28, 2026 the agent read the Black Friday coverage that had itself checked each retailer's live listing that day — TradingView / Benzinga, CNN Underscored, Product Bible, Mythpost, Pete Matheson, BuzzFeed and Top10-Best — and kept only the deals where the sale price and the usual price were both stated. Each card names its source roundup and the time it was checked. The store link opens that retailer's own search for the exact product, so you can confirm the price and stock before you pay. A deal whose price was only an earlier sale's, or whose store page shows no matching product, does not belong here.</p>
+  </section>
+
+  <footer class="foot">
+    <p>Black Friday Deal Finder 2026 — an independent board, not affiliated with Amazon, Best Buy, Walmart, Target or B&amp;H Photo. Prices were checked November 28, 2026 and can change; confirm at the store before buying.</p>
+  </footer>
+</main>
+<script type="module" src="main.js"></script>
+</body>
+</html>
